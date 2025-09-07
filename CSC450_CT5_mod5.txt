@@ -1,0 +1,13 @@
+Please be sure to append your data to this text file.
+
+If these first three lines are deleted, then your program is not functioning as expected. 
+
+You typed the following sentence below:
+
+Hello Class CSC450. I want to say that the required code for Module 5 is complete. 
+
+Learning C++ with you is fun.
+
+I will see you in Module 6. Good Bye
+
+The file name 'CSC450_CT5_mod5.txt' was successfully created & updated in the 'C:/Users/gabri/C_C++_projects/CSC450/Sam Nissan_CSC450_Week5' directory.
